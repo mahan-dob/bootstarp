@@ -1,250 +1,233 @@
 <!doctype html>
 <html lang="en" dir="rtl">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Bootstrap demo</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.rtl.min.css" rel="stylesheet">
-    <link
-  rel="stylesheet"
-  href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
-/>
-  </head>
-  <body class="d-flex">
-    <aside id="sidebar" class="offcanvas-lg offcanvas-start bg-dark w-50" tabindex="-1" aria-labelledby="offcanvasExampleLabel">
-      <div class="offcanvas-header d-lg-none">
-        <button type="button" class="btn-close"     
-        data-bs-toggle="offcanvas"
-        data-bs-target="#sidebar"
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bootstrap demo</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.rtl.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css" />
+</head>
+
+<body class="d-flex">
+  <aside id="sidebar" class="offcanvas-lg offcanvas-start bg-dark w-50" tabindex="-1"
+    aria-labelledby="offcanvasExampleLabel">
+    <div class="offcanvas-header d-lg-none">
+      <button type="button" class="btn-close" data-bs-toggle="offcanvas" data-bs-target="#sidebar"
         aria-controls="sidebar"></button>
+    </div>
+    <div class="offcanvas-body d-flex flex-column p-0">
+      <h4 class="fw-bold mb-4 tex-center text-white text-center">
+        <i class="bi bi-speedometer2"></i>
+        پنل مدیریت
+      </h4>
+      <ul class="nav nav-pills flex-column gap-2 w-100">
+        <li>
+          <a href="#" class="nav-link text-white gap-1 d-flex align-items-center">
+            <i class="bi bi-house"></i>داشبورد</a>
+        </li>
+        <li>
+          <a href="#" class="nav-link text-white gap-1 d-flex align-items-center">
+            <i class="bi bi-people"></i>کاربران</a>
+        </li>
+        <li>
+          <a href="#" class="nav-link text-white gap-1 d-flex align-items-center">
+            <i class="bi bi-cart"></i>سفارش ها</a>
+        </li>
+        <li>
+          <a href="#" class="nav-link text-white gap-1 d-flex align-items-center">
+            <i class="bi bi-file-earmark-text"></i>گزارش ها</a>
+        </li>
+        <li>
+          <a href="#" class="nav-link text-white gap-1 d-flex align-items-center">
+            <i class="bi bi-gear"></i>تنظیمات</a>
+        </li>
+        <li>
+          <a href="#" class="nav-link text-white gap-1 d-flex align-items-center">
+            <i class="bi bi-box-arrow-left"></i>خروج</a>
+        </li>
+      </ul>
+    </div>
+  </aside>
+
+  <section class="flex w-100">
+    <nav class="navbar sticky-top bg-white shadow-sm w-100 d-flex justify-content-between align-items-center">
+      <button class="navbar-toggler bg-primary text-white pb-2 d-lg-none" type="button" data-bs-toggle="offcanvas"
+        data-bs-target="#sidebar" aria-expanded="false" aria-label="Toggle navigation">
+        منو</button>
+      <h3 class="d-none d-md-block">داشبورد</h3>
+      <div class="d-flex align-items-center gap-2">
+        <input type="text" class="form-control" placeholder="جستجو" title="جستجو">
+        <button class="btn border border-primary text-primary">جستجو</button>
       </div>
-      <div class="offcanvas-body d-flex flex-column p-0">
-        <h4 class="fw-bold mb-4 tex-center text-white text-center">
-          <i class="bi bi-speedometer2"></i>
-         پنل مدیریت
-        </h4>
-          <ul class="nav nav-pills flex-column gap-2 w-100">
-            <li>
-              <a href="#" class="nav-link text-white gap-1 d-flex align-items-center">
-                <i class="bi bi-house"></i>داشبورد</a>
-            </li>
-            <li>
-              <a href="#" class="nav-link text-white gap-1 d-flex align-items-center">
-                <i class="bi bi-people"></i>کاربران</a>
-            </li>
-            <li>
-              <a href="#" class="nav-link text-white gap-1 d-flex align-items-center">
-                <i class="bi bi-cart"></i>سفارش ها</a>
-            </li>
-            <li>
-              <a href="#" class="nav-link text-white gap-1 d-flex align-items-center">
-                <i class="bi bi-file-earmark-text"></i>گزارش ها</a>
-            </li>
-            <li>
-              <a href="#" class="nav-link text-white gap-1 d-flex align-items-center">
-                <i class="bi bi-gear"></i>تنظیمات</a>
-            </li>
-            <li>
-              <a href="#" class="nav-link text-white gap-1 d-flex align-items-center">
-                <i class="bi bi-box-arrow-left"></i>خروج</a>
-            </li>
-          </ul>
+      <button class="btn btn-primary">
+        <i class="bi bi-box-arrow-in-right"></i>ورود</button>
       </div>
-    </aside>
+    </nav>
 
-    <section class="flex w-100">
-      <nav class="navbar sticky-top bg-white shadow-sm w-100 d-flex justify-content-between align-items-center">
-        <button class="navbar-toggler bg-primary text-white pb-2 d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#sidebar" aria-expanded="false" aria-label="Toggle navigation">
-          منو</button>
-          <h3>داشبورد</h3>
-          <div class="d-flex align-items-center gap-2">
-            <input type="text" class="form-control" placeholder="جستجو" title="جستجو">
-            <button class="btn border border-primary text-primary">جستجو</button>
-            </div>
-            <button class="btn btn-primary">
-              <i class="bi bi-box-arrow-in-right"></i>ورود</button>
-          </div>
-      </nav>
+    <div class="container p-4">
+      <div class="bg-primary p-4 rounded-3 mb-5">
+        <span class="bg-warning fs-6 px-1 rounded-2">نسخه جدید</span>
+        <h3 class="text-white">طراحی مدرن با bootstarp</h3>
+        <p class="text-white">یه قالب ساده, واکنشگرا, آماده برای استفاده در پروژه وب.</p>
+        <button class="btn bg-white fw-bold">شروع کنید</button>
+      </div>
 
-      <div class="container p-4">
-        <div class="bg-primary p-4 rounded-3 mb-5">
-          <span class="bg-warning fs-6 px-1 rounded-2">نسخه جدید</span>
-          <h3 class="text-white">طراحی مدرن با bootstarp</h3>
-          <p class="text-white">یه قالب ساده, واکنشگرا, آماده برای استفاده در پروژه وب.</p>
-          <button class="btn bg-white fw-bold">شروع کنید</button>
-        </div>
+      <div
+        class="bg-success bg-opacity-25 border border-success border-opacity-50 rounded-1 d-flex align-items-center justify-content-between">
+        <p class="m-0 px-3 py-2">ثبت نام شما با موفقیت انجام شد.</p>
+        <i class="bi bi-x-lg me-2"></i>
+      </div>
 
-        <div class="bg-success bg-opacity-25 border border-success border-opacity-50 rounded-1 d-flex align-items-center justify-content-between">
-          <p class="m-0 px-3 py-2">ثبت نام شما با موفقیت انجام شد.</p>
-          <i class="bi bi-x-lg me-2"></i>
-        </div>
-        
-        <div class="row">
-          <div class="mt-3 col" style="justify-items: center;">
-            <div class="card" style="width: 18rem;">
-              <div class="card-body">
-                <h5 class="card-title fs-6">کاربران</h5>
-                <h6 class="card-subtitle mb-2 text-primary fw-bold fs-3">1,245</h6>
-                <div class="card-footer text-white bg-success rounded-2 fw-bold text-center p-0" style="font-size: 11px;"> +12%
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="mt-3 col" style="justify-items: center;">
-            <div class="card" style="width: 18rem;">
-              <div class="card-body">
-                <h5 class="card-title fs-6">سفارش ها</h5>
-                <h6 class="card-subtitle mb-2 text-danger fw-bold fs-3">326</h6>
-                <div class="card-footer text-white bg-danger rounded-2 fw-bold text-center p-0" style="font-size: 11px;"> -3%
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="mt-3 col" style="justify-items: center;">
-            <div class="card" style="width: 18rem;">
-              <div class="card-body">
-                <h5 class="card-title fs-6">درآمد</h5>
-                <h6 class="card-subtitle mb-2 text-success fw-bold fs-3">85M</h6>
-                <div class="card-footer text-white bg-info rounded-2 fw-bold text-center p-0" style="font-size: 11px;"> امروز
-                </div>
+      <div class="row">
+        <div class="mt-3 col" style="justify-items: center;">
+          <div class="card" style="width: 18rem;">
+            <div class="card-body">
+              <h5 class="card-title fs-6">کاربران</h5>
+              <h6 class="card-subtitle mb-2 text-primary fw-bold fs-3">1,245</h6>
+              <div class="card-footer text-white bg-success rounded-2 fw-bold text-center p-0" style="font-size: 11px;">
+                +12%
               </div>
             </div>
           </div>
         </div>
+        <div class="mt-3 col" style="justify-items: center;">
+          <div class="card" style="width: 18rem;">
+            <div class="card-body">
+              <h5 class="card-title fs-6">سفارش ها</h5>
+              <h6 class="card-subtitle mb-2 text-danger fw-bold fs-3">326</h6>
+              <div class="card-footer text-white bg-danger rounded-2 fw-bold text-center p-0" style="font-size: 11px;">
+                -3%
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="mt-3 col" style="justify-items: center;">
+          <div class="card" style="width: 18rem;">
+            <div class="card-body">
+              <h5 class="card-title fs-6">درآمد</h5>
+              <h6 class="card-subtitle mb-2 text-success fw-bold fs-3">85M</h6>
+              <div class="card-footer text-white bg-info rounded-2 fw-bold text-center p-0" style="font-size: 11px;">
+                امروز
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
 
-<form 
-  class="row g-3 needs-validation border rounded-2 mt-4" 
-  novalidate 
-  onsubmit="handleFormSubmit(event)"
-  aria-labelledby="formTitle"
->
-  <!-- Form Title -->
-  <div class="col-12">
-    <h4 id="formTitle" class="mb-3">فرم ثبت اطلاعات</h4>
-  </div>
-  
-  <!-- Name Fields -->
-  <div class="col-md-6 form-floating">
-    <input 
-      type="text" 
-      class="form-control" 
-      id="firstName" 
-      name="firstName"
-      required
-      aria-describedby="firstNameHelp"
-      placeholder="Enter first name"
-    >
-    <label for="firstName" class="form-label">
-      نام <span class="text-danger">*</span>
-    </label>
-  </div>
+      <form class="row g-3 needs-validation border rounded-2 mt-4" novalidate onsubmit="handleFormSubmit(event)"
+        aria-labelledby="formTitle">
+        <!-- Form Title -->
+        <div class="col-12">
+          <h4 id="formTitle" class="mb-3">فرم ثبت اطلاعات</h4>
+        </div>
 
-  <div class="form-floating >
+        <!-- Name Fields -->
+        <div class="col-md-6 form-floating">
+          <input type="text" class="form-control" id="firstName" name="firstName" required
+            aria-describedby="firstNameHelp" placeholder="Enter first name">
+          <label for="firstName" class="form-label">
+            نام <span class="text-danger">*</span>
+          </label>
+        </div>
+
+        <div class="form-floating >
     <label for="">موضوع</label>
-    <select class="form-select" aria-label="Default select example">
-      <option selected>پشتیبانی</option>
-      <option value="1">فروش</option>
-      <option value="2">مشاوره</option>
-    </select>
-  </div>
+    <select class=" form-select" aria-label="Default select example">
+          <option selected>پشتیبانی</option>
+          <option value="1">فروش</option>
+          <option value="2">مشاوره</option>
+          </select>
+        </div>
 
-  <!-- Email Field -->
-  <div class="col-6">
-    <label for="mailInput" class="mb-2">ایمیل</label>
-    <div class="input-group mb-3" id="mailInput">
-      <span class="input-group-text" id="basic-addon1">@</span>
-      <input type="text" class="form-control" placeholder="example@mail.com" aria-label="Username" aria-describedby="basic-addon1">
-    </div>
-  </div>
+        <!-- Email Field -->
+        <div class="col-6">
+          <label for="mailInput" class="mb-2">ایمیل</label>
+          <div class="input-group mb-3" id="mailInput">
+            <span class="input-group-text" id="basic-addon1">@</span>
+            <input type="text" class="form-control" placeholder="example@mail.com" aria-label="Username"
+              aria-describedby="basic-addon1">
+          </div>
+        </div>
 
-  <div class="col-6">
-    <label class="mb-2">سطح اهمیت</label>
-    <div class="row rounded-2 overflow-hidden mx-1">
-      <input type="radio" class="btn-check" style="width: 0;" name="options-outlined" id="success-outlined" autocomplete="off" checked>
-      <label class="btn rounded-0 btn-outline-success col-4" for="success-outlined">معمولی</label>
-      
-      <input type="radio" class="btn-check" style="width: 0;" name="options-outlined" id="warning-outlined" autocomplete="off">
-      <label class="btn rounded-0 btn-outline-warning col-4" for="warning-outlined">مهم</label>
-      
-      <input type="radio" class="btn-check" style="width: 0;" name="options-outlined" id="danger-outlined" autocomplete="off">
-      <label class="btn rounded-0 btn-outline-danger col-4" for="danger-outlined">فوری</label>
-    </div>
-  </div>
+        <div class="col-6">
+          <label class="mb-2">سطح اهمیت</label>
+          <div class="row rounded-2 overflow-hidden mx-1">
+            <input type="radio" class="btn-check" style="width: 0;" name="options-outlined" id="success-outlined"
+              autocomplete="off" checked>
+            <label class="btn rounded-0 btn-outline-success col-4" for="success-outlined">معمولی</label>
 
-    <div class="d-flex directo">
-      <label for="">پیام</label>
-      <textarea class="form-control" aria-label="With textarea"></textarea>
-    </div>
-  <!-- Terms Checkbox -->
-  <div class="col-12">
-    <div class="form-check">
-      <input 
-        class="form-check-input" 
-        type="checkbox" 
-        value="" 
-        id="terms"
-        name="terms"
-        required
-        aria-describedby="termsHelp"
-      >
-      <label class="form-check-label" for="terms">
-        قوانین قبول دارم <span class="text-danger">*</span>
-      </label>
-    </div>
-  </div>
-  
-  <!-- Submit Button -->
-  <div class="col-12">
-    <button 
-      class="btn btn-primary px-5" 
-      type="submit"
-      aria-describedby="submitHelp"
-    >
-      <span class="spinner-border spinner-border-sm me-2 d-none" role="status" aria-hidden="true"></span>
-      ارسال فرم
-    </button>
-    <button 
-      class="btn  border border-2" 
-      type="erase"
-    >
-      <span class="spinner-border spinner-border-sm me-2 d-none" role="status" aria-hidden="true"></span>
-    پاک کردن
-    </button>
-  </div>
-  
-</form>
+            <input type="radio" class="btn-check" style="width: 0;" name="options-outlined" id="warning-outlined"
+              autocomplete="off">
+            <label class="btn rounded-0 btn-outline-warning col-4" for="warning-outlined">مهم</label>
 
-      <div class="d-flex gap-4
-      mt-4">
-        <div class="accordion border rounded-2 p-2 w-100" id="accordionExample">
+            <input type="radio" class="btn-check" style="width: 0;" name="options-outlined" id="danger-outlined"
+              autocomplete="off">
+            <label class="btn rounded-0 btn-outline-danger col-4" for="danger-outlined">فوری</label>
+          </div>
+        </div>
+
+        <div>
+          <label for="">پیام</label>
+          <textarea class="form-control" aria-label="With textarea"></textarea>
+        </div>
+        <!-- Terms Checkbox -->
+        <div class="col-12">
+          <div class="form-check">
+            <input class="form-check-input" type="checkbox" value="" id="terms" name="terms" required
+              aria-describedby="termsHelp">
+            <label class="form-check-label" for="terms">
+              قوانین قبول دارم <span class="text-danger">*</span>
+            </label>
+          </div>
+        </div>
+
+        <!-- Submit Button -->
+        <div class="col-12">
+          <button class="btn btn-primary px-5" type="submit" aria-describedby="submitHelp">
+            <span class="spinner-border spinner-border-sm me-2 d-none" role="status" aria-hidden="true"></span>
+            ارسال فرم
+          </button>
+          <button class="btn  border border-2" type="erase">
+            <span class="spinner-border spinner-border-sm me-2 d-none" role="status" aria-hidden="true"></span>
+            پاک کردن
+          </button>
+        </div>
+
+      </form>
+
+      <div class="d-flex gap-4 mt-4 flex-wrap">
+        <div class="accordion border rounded-2 p-2 flex-grow-1" id="accordionExample">
           <h3>سوالات متداول</h3>
           <div class="accordion-item">
             <h2 class="accordion-header">
-              <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+              <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne"
+                aria-expanded="true" aria-controls="collapseOne">
                 آیا این قالب واکنشگراست ؟
               </button>
             </h2>
             <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
               <div class="accordion-body">
-                بله با <strong>grid</strong> سیستم <strong>bootstrap</strong> ساخبه 
+                بله با <strong>grid</strong> سیستم <strong>bootstrap</strong> ساخبه
               </div>
             </div>
           </div>
           <div class="accordion-item">
             <h2 class="accordion-header">
-              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
                 آیا فرم قابل توسعه هست ؟
               </button>
             </h2>
             <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
               <div class="accordion-body">
-                نه          
+                نه
               </div>
             </div>
           </div>
         </div>
-  
-        <div class="border rounded-2 p-2 w-100">
+
+        <div class="border rounded-2 p-2 flex-grow-1">
           <h4>لیست کاربران</h4>
           <table class="table">
             <thead>
@@ -271,8 +254,11 @@
       </div>
 
     </div>
-    </section>
+  </section>
 
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
-  </body>
-</html> 
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+</body>
+
+</html>
